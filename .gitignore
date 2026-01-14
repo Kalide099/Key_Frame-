@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+output/
+
+# Local wheel caches
+.tmp_wheels/
+*.whl
+
+# Large local media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
